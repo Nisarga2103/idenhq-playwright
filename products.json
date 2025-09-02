@@ -1,0 +1,222 @@
+[
+  {
+    "ID": "0",
+    "Stock": "820",
+    "Size": "7×29×33 cm",
+    "Warranty": "1 Year",
+    "Rating": "2.6",
+    "Last Updated": "2025-09-01",
+    "Price": "$761.87",
+    "Item": "Premium Beauty Lite",
+    "Weight (kg)": "14.12"
+  },
+  {
+    "ID": "1",
+    "Stock": "785",
+    "Size": "16×30×18 cm",
+    "Warranty": "5 Years",
+    "Rating": "2.7",
+    "Last Updated": "2025-08-18",
+    "Price": "$143.92",
+    "Item": "Smart Sports Tool",
+    "Weight (kg)": "14.61"
+  },
+  {
+    "ID": "2",
+    "Stock": "414",
+    "Size": "32×7×22 cm",
+    "Warranty": "1 Year",
+    "Rating": "3.6",
+    "Last Updated": "2025-08-15",
+    "Price": "$564.00",
+    "Item": "Classic Health Pro",
+    "Weight (kg)": "13.01"
+  },
+  {
+    "ID": "3",
+    "Stock": "41",
+    "Size": "39×51×31 cm",
+    "Warranty": "None",
+    "Rating": "4.2",
+    "Last Updated": "2025-08-17",
+    "Price": "$652.24",
+    "Item": "Smart Electronics Set",
+    "Weight (kg)": "14.04"
+  },
+  {
+    "ID": "4",
+    "Stock": "211",
+    "Size": "48×25×34 cm",
+    "Warranty": "6 Months",
+    "Rating": "1.8",
+    "Last Updated": "2025-08-13",
+    "Price": "$629.97",
+    "Item": "Deluxe Electronics Kit",
+    "Weight (kg)": "10.8"
+  },
+  {
+    "ID": "5",
+    "Stock": "277",
+    "Size": "45×10×32 cm",
+    "Warranty": "6 Months",
+    "Rating": "4.3",
+    "Last Updated": "2025-08-29",
+    "Price": "$322.92",
+    "Item": "Budget Home & Kitchen Plus",
+    "Weight (kg)": "19.75"
+  },
+  {
+    "ID": "6",
+    "Stock": "289",
+    "Size": "35×23×6 cm",
+    "Warranty": "2 Years",
+    "Rating": "3.6",
+    "Last Updated": "2025-08-04",
+    "Price": "$751.92",
+    "Item": "Portable Office System",
+    "Weight (kg)": "6.17"
+  },
+  {
+    "ID": "7",
+    "Stock": "163",
+    "Size": "52×27×27 cm",
+    "Warranty": "None",
+    "Rating": "1.9",
+    "Last Updated": "2025-08-08",
+    "Price": "$632.42",
+    "Item": "Modern Home & Kitchen Set",
+    "Weight (kg)": "20.09"
+  },
+  {
+    "ID": "8",
+    "Stock": "131",
+    "Size": "25×16×20 cm",
+    "Warranty": "90 Days",
+    "Rating": "3.2",
+    "Last Updated": "2025-08-16",
+    "Price": "$732.23",
+    "Item": "Portable Sports Package",
+    "Weight (kg)": "3.58"
+  },
+  {
+    "ID": "9",
+    "Stock": "90",
+    "Size": "17×9×22 cm",
+    "Warranty": "Lifetime",
+    "Rating": "4.8",
+    "Last Updated": "2025-08-27",
+    "Price": "$985.95",
+    "Item": "Smart Clothing Plus",
+    "Weight (kg)": "13.94"
+  },
+  {
+    "ID": "10",
+    "Stock": "924",
+    "Size": "32×49×19 cm",
+    "Warranty": "3 Years",
+    "Rating": "1.6",
+    "Last Updated": "2025-08-10",
+    "Price": "$936.57",
+    "Item": "Portable Beauty Series",
+    "Weight (kg)": "4.76"
+  },
+  {
+    "ID": "11",
+    "Stock": "712",
+    "Size": "31×22×33 cm",
+    "Warranty": "3 Years",
+    "Rating": "4.6",
+    "Last Updated": "2025-08-20",
+    "Price": "$596.69",
+    "Item": "Luxury Office Tool",
+    "Weight (kg)": "9.63"
+  },
+  {
+    "ID": "12",
+    "Stock": "220",
+    "Size": "37×44×15 cm",
+    "Warranty": "2 Years",
+    "Rating": "1.4",
+    "Last Updated": "2025-08-12",
+    "Price": "$748.76",
+    "Item": "Ultimate Books Bundle",
+    "Weight (kg)": "8.97"
+  },
+  {
+    "ID": "13",
+    "Stock": "754",
+    "Size": "35×50×20 cm",
+    "Warranty": "2 Years",
+    "Rating": "1.5",
+    "Last Updated": "2025-08-09",
+    "Price": "$725.62",
+    "Item": "Eco-friendly Sports Set",
+    "Weight (kg)": "7.35"
+  },
+  {
+    "ID": "14",
+    "Stock": "622",
+    "Size": "23×31×7 cm",
+    "Warranty": "1 Year",
+    "Rating": "4.6",
+    "Last Updated": "2025-08-18",
+    "Price": "$763.09",
+    "Item": "Advanced Office Pro",
+    "Weight (kg)": "5.81"
+  },
+  {
+    "ID": "15",
+    "Stock": "37",
+    "Size": "51×23×34 cm",
+    "Warranty": "5 Years",
+    "Rating": "4.3",
+    "Last Updated": "2025-08-18",
+    "Price": "$487.59",
+    "Item": "Advanced Automotive Max",
+    "Weight (kg)": "17.42"
+  },
+  {
+    "ID": "16",
+    "Stock": "802",
+    "Size": "38×30×20 cm",
+    "Warranty": "30 Days",
+    "Rating": "1.8",
+    "Last Updated": "2025-08-10",
+    "Price": "$510.00",
+    "Item": "Essential Health Lite",
+    "Weight (kg)": "12.17"
+  },
+  {
+    "ID": "17",
+    "Stock": "362",
+    "Size": "14×5×32 cm",
+    "Warranty": "3 Years",
+    "Rating": "2.4",
+    "Last Updated": "2025-08-08",
+    "Price": "$509.24",
+    "Item": "Compact Health Series",
+    "Weight (kg)": "12.13"
+  },
+  {
+    "ID": "18",
+    "Stock": "783",
+    "Size": "16×20×26 cm",
+    "Warranty": "90 Days",
+    "Rating": "4.3",
+    "Last Updated": "2025-08-30",
+    "Price": "$997.53",
+    "Item": "Premium Toys Solution",
+    "Weight (kg)": "19.9"
+  },
+  {
+    "ID": "19",
+    "Stock": "68",
+    "Size": "40×15×22 cm",
+    "Warranty": "90 Days",
+    "Rating": "3.5",
+    "Last Updated": "2025-08-09",
+    "Price": "$514.21",
+    "Item": "Smart Office Solution",
+    "Weight (kg)": "13.55"
+  }
+]
